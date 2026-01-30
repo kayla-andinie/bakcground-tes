@@ -1,0 +1,16 @@
+.bgimage {
+    background-image: url(https://stickershop.line-scdn.net/stickershop/v1/product/23651336/LINEStorePC/main.png?v=1);
+    background-position: left top;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+.gradient1 {
+    height: 100px;
+    background-image: linear-gradient(to right, red, yellow, purple, blue);
+}
+
+.gradient2 {
+    height: 100px;
+    background-image: linear-gradient(to top right,
+    red, orange, yellow, green, blue, purple);
+}
